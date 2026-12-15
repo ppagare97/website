@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recommendations · Pranav Pagare</title>
+  <meta name="description" content="Books, movies and articles Pranav Pagare recommends.">
+  <meta property="og:title" content="Recommendations · Pranav Pagare">
+  <meta property="og:description" content="Books, movies and articles worth your time.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fffaf5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="recs">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html">PP</a>
+      <nav>
+        <a href="index.html">← Home</a>
+        <a href="#books">Books</a>
+        <a href="#movies">Movies</a>
+        <a href="#articles">Articles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero small-hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="wrap">
+        <p class="eyebrow">Worth your time</p>
+        <h1>Recommendations</h1>
+        <p class="headline">Books, movies and articles I think are worth your time.</p>
+      </div>
+    </section>
+    <p id="error" class="wrap err" hidden></p>
+
+    <section id="books"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">01</p><h2>Books</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="movies" class="tint"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">02</p><h2>Movies</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="articles"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">03</p><h2>Articles</h2></div>
+      <div data-slot></div>
+    </div></section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap foot">
+      <p class="foot-title">Let's connect</p>
+      <div class="foot-links" id="footer-links"></div>
+      <p class="small">© <span id="year"></span> <span id="footer-name"></span></p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -4,18 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pranav Pagare</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 80px auto; padding: 0 20px; line-height: 1.6; }
-  </style>
+  <meta name="description" content="Pranav Pagare, Senior Product Manager building B2B SaaS and cloud marketplace products.">
+  <meta property="og:title" content="Pranav Pagare">
+  <meta property="og:description" content="Senior Product Manager building B2B SaaS and cloud marketplace products.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fffaf5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1>Pranav Pagare</h1>
-  <p>Welcome to my personal website.</p>
+<body data-page="home">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top">PP</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#sports">Sports</a>
+        <a href="#people">People</a>
+        <a href="recommendations.html" class="pill">Recommendations</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>About me</h2>
-  <p>Write a few lines about yourself here.</p>
+  <main>
+    <section class="hero" id="top">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="wrap hero-in" id="hero-slot"></div>
+    </section>
+    <p id="error" class="wrap err" hidden></p>
 
-  <h2>Contact</h2>
-  <p><a href="https://github.com/ppagare97">GitHub</a></p>
+    <section id="about"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">01</p><h2>About</h2></div>
+      <div class="prose" data-slot></div>
+    </div></section>
+
+    <section id="now" class="tint"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">02</p><h2>Now</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="highlights"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">03</p><h2>Highlights</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="experience" class="tint"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">04</p><h2>Experience</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">05</p><h2>Side projects</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="sports" class="tint"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">06</p><h2>Sports</h2></div>
+      <div data-slot></div>
+    </div></section>
+
+    <section id="people"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">07</p><h2>People who mean a lot to me</h2></div>
+      <div data-slot></div>
+    </div></section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap foot">
+      <p class="foot-title">Let's connect</p>
+      <div class="foot-links" id="footer-links"></div>
+      <p class="small">© <span id="year"></span> <span id="footer-name"></span></p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
 </body>
 </html>

@@ -67,7 +67,7 @@ Employee #4
 ## Sports
 updated: Dec 2026
 ### Teams
-- Your favourite team | Sport | One line on how they're doing right now.
+- Bengaluru FC (BFC) | Football | Top of the table! Borja having a great season.
 - Another team | Sport | Another one-liner, edit it whenever the form changes.
 ### Players
 - Your favourite player | Sport | One line on what they're up to this season.
